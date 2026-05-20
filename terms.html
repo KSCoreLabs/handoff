@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | HandOff</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .content-page {
+            padding: 150px 5% 100px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .content-page h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .content-page h2 {
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            color: var(--accent-glow);
+        }
+        .content-page p, .content-page ul {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .content-page ul {
+            padding-left: 20px;
+        }
+        .content-page li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Particles Background Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="nav-icon">
+                    <span>HandOff</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-menu">
+                <div class="nav-links">
+                    <a href="about.html">About App</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html" class="active">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="nav-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="index.html#cta" class="nav-cta">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Terms Content -->
+    <main class="content-page fade-in">
+        <h1>Terms of <span class="highlight">Service</span></h1>
+        <p>Last Updated: May 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By downloading, installing, or using the HandOff application ("App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
+
+        <h2>2. Intended Use</h2>
+        <p>HandOff is designed as a personal security and auditing tool for devices you own or have explicit authorization to monitor. It is intended to log app usage and capture unauthorized access attempts solely for your peace of mind when lending your device.</p>
+        
+        <h2>3. User Responsibilities</h2>
+        <p>You agree to use HandOff in compliance with all applicable local, state, and national laws. You are strictly prohibited from using the App for malicious tracking, stalking, or any unauthorized surveillance of individuals without their consent where required by law.</p>
+
+        <h2>4. Disclaimer of Warranties</h2>
+        <p>HandOff is provided "as is" without any warranty of any kind. While we strive for maximum reliability, KSCore Labs does not guarantee that the App will catch every unauthorized action or function flawlessly on every Android device or OS version.</p>
+
+        <h2>5. Unofficial and Modified Versions</h2>
+        <p><strong class="highlight">WARNING:</strong> KSCore Labs will not be held responsible or liable if you use any modified, tampered, or unofficial version of the HandOff app. If you download the app from unofficial sources and experience data loss, privacy breaches, or device malfunctions, it is entirely at your own risk. Always use the official release.</p>
+
+        <h2>6. Limitation of Liability</h2>
+        <p>In no event shall KSCore Labs or its developers be liable for any direct, indirect, incidental, or consequential damages arising out of the use or inability to use the App, including any data loss or device malfunction.</p>
+
+        <h2>7. Modifications</h2>
+        <p>We reserve the right to modify these terms at any time. Continued use of the App following any changes constitutes your acceptance of the new terms.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-developer">
+                    <div class="footer-dev-visual">
+                       <a href="https://kscorelabs.github.io/" target="_blank"><img src="developer/developer_logo.png" alt="KSCore" class="footer-dev-image"></a> 
+                    </div>
+                    <div class="footer-dev-text">
+                        <h4>Built by <span class="highlight">KSCoreLabs</span></h4>
+                        <p>Dedicated to creating premium, secure, and user-first applications. Every line of code is written to ensure your peace of mind.</p>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="about.html">About App</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="footer-icon">
+                    <span>HandOff</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="footer-legal">
+                    &copy; 2026 HandOff. A KSCore Labs Project. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Modal -->
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-glow"></div>
+            <button class="modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon"><i class="fa-solid fa-circle-info"></i></div>
+            <h3 id="modal-title">Under Review</h3>
+            <p id="modal-message">HandOff is currently under review by the Google Play Store. Please download the APK directly.</p>
+            <button class="btn btn-primary modal-action">Understood</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

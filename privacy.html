@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | HandOff</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .content-page {
+            padding: 150px 5% 100px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .content-page h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .content-page h2 {
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            color: var(--accent-glow);
+        }
+        .content-page p, .content-page ul {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .content-page ul {
+            padding-left: 20px;
+        }
+        .content-page li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Particles Background Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="nav-icon">
+                    <span>HandOff</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-menu">
+                <div class="nav-links">
+                    <a href="about.html">About App</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="privacy.html" class="active">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="nav-socials">
+                    <a href="https://www.facebook.com/SinghKrishna0006" aria-label="Facebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/kscorelabs" aria-label="X (Twitter)" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/kscorelabs" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="index.html#cta" class="nav-cta">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Privacy Policy Content -->
+    <main class="content-page fade-in">
+        <h1>Privacy <span class="highlight">Policy</span></h1>
+        <p>Last Updated: May 2026</p>
+
+        <h2>1. Absolute Local Security</h2>
+        <p>At HandOff, built by KSCore Labs, your privacy is our foundational principle. HandOff is designed to be an offline, local-only audit tool. We do not collect, transmit, store, or sell any of your personal data, app usage statistics, or intruder selfies to external servers.</p>
+
+        <h2>2. Data Collection & Usage</h2>
+        <p>HandOff strictly logs data on your local device to function properly:</p>
+        <ul>
+            <li><strong>App Usage:</strong> The apps opened, timestamps, and durations are logged temporarily in local storage to generate your audit report.</li>
+            <li><strong>Camera Access:</strong> The "Intruder Selfie" feature only captures images if unauthorized access is detected, and these images remain strictly on your local device storage.</li>
+        </ul>
+
+        <h2>3. Third-Party Access</h2>
+        <p>Because HandOff does not transmit data over the internet, no third party has access to your usage logs or photos. Your data belongs to you.</p>
+
+        <h2>4. Permissions Required</h2>
+        <p>To operate, HandOff requires specific Android permissions (such as Usage Access and Camera). These are used strictly in the background while a session is active and are completely contained within the app's local environment.</p>
+
+        <h2>5. Changes to This Policy</h2>
+        <p>We may update this policy periodically to reflect changes in our app features or regulatory requirements. Any updates will be reflected on this page.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions or concerns about this Privacy Policy, please reach out to the KSCore Labs development team.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-developer">
+                    <div class="footer-dev-visual">
+                       <a href="https://kscorelabs.github.io/" target="_blank"><img src="developer/developer_logo.png" alt="KSCore" class="footer-dev-image"></a> 
+                    </div>
+                    <div class="footer-dev-text">
+                        <h4>Built by <span class="highlight">KSCoreLabs</span></h4>
+                        <p>Dedicated to creating premium, secure, and user-first applications. Every line of code is written to ensure your peace of mind.</p>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="about.html">About App</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="footer-icon">
+                    <span>HandOff</span>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/SinghKrishna0006" aria-label="Facebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/kscorelabs" aria-label="X (Twitter)" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/kscorelabs" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="footer-legal">
+                    &copy; 2026 HandOff. A KSCore Labs Project. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

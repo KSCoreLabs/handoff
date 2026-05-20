@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | HandOff by KSCore Labs</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-hero {
+            padding: 150px 5% 100px;
+            text-align: center;
+        }
+        .about-hero-img {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 30px;
+        }
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        .about-hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .founder-section {
+            padding: 100px 5%;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.4), rgba(5, 8, 17, 0.6));
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .founder-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .founder-visual {
+            flex: 1;
+            position: relative;
+            max-width: 400px;
+        }
+        .founder-image {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            border: 2px solid var(--accent-glow);
+            box-shadow: 0 20px 50px rgba(0, 255, 136, 0.2);
+            position: relative;
+            z-index: 2;
+        }
+        .founder-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120%;
+            height: 120%;
+            background: var(--accent-glow);
+            filter: blur(100px);
+            opacity: 0.15;
+            z-index: 1;
+        }
+        .founder-text {
+            flex: 1;
+        }
+        .founder-text h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        .founder-text p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        .founder-socials {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .founder-socials a {
+            font-size: 1.5rem;
+            color: var(--accent-glow);
+            transition: transform 0.3s, text-shadow 0.3s;
+        }
+        .founder-socials a:hover {
+            transform: translateY(-3px);
+            text-shadow: 0 0 15px var(--accent-glow);
+        }
+
+        @media (max-width: 900px) {
+            .founder-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .founder-socials {
+                justify-content: center;
+            }
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Particles Background Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="nav-icon">
+                    <span>HandOff</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-menu">
+                <div class="nav-links">
+                    <a href="about.html" class="active">About App</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="nav-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="index.html#cta" class="nav-cta">Download</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="about-hero fade-in">
+        <img src="images/icon.webp" alt="HandOff Logo" class="about-hero-img" style="max-width: 200px;">
+        <h1>About <span class="highlight">HandOff</span></h1>
+        <p>Your phone is your most personal possession. HandOff was built to ensure that you never have to guess what happens when it leaves your hands. We bridge the gap between high-end aesthetic design and robust, uncompromising local security.</p>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="founder-section fade-in">
+        <div class="founder-container">
+            <div class="founder-visual">
+                <img src="images/mockup.png" alt="HandOff App Mockup" class="founder-image" style="border:none; box-shadow:none; border-radius: 0;">
+                <div class="founder-glow"></div>
+            </div>
+            <div class="founder-text">
+                <h2>Our <span class="highlight">Mission</span></h2>
+                <p>HandOff was born out of a universal frustration: the anxiety of handing over an unlocked device to a friend, family member, or stranger. We realized that true peace of mind comes from knowing exactly what happens when you aren't looking.</p>
+                <p>Instead of relying on cloud servers or complicated setups, we engineered HandOff to be a silent, offline sentinel. Every line of code is written to run strictly on your device, transparently tracking app usage and capturing unauthorized access without ever compromising your privacy.</p>
+                <p>Proudly developed by Krishna Singh at KSCore Labs, HandOff represents our commitment to creating premium, secure, and user-first applications.</p>
+                
+                <div class="founder-socials" style="margin-top: 20px;">
+                    <a href="https://kscorelabs.github.io/" target="_blank" class="btn btn-secondary" style="font-size: 1rem;"><i class="fa-solid fa-globe"></i> Visit KSCore Labs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-developer">
+                    <div class="footer-dev-visual">
+                       <a href="https://kscorelabs.github.io/" target="_blank"><img src="developer/developer_logo.png" alt="KSCore" class="footer-dev-image"></a> 
+                    </div>
+                    <div class="footer-dev-text">
+                        <h4>Built by <span class="highlight">KSCoreLabs</span></h4>
+                        <p>Dedicated to creating premium, secure, and user-first applications. Every line of code is written to ensure your peace of mind.</p>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="about.html">About App</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="images/icon.webp" alt="HandOff Logo" class="footer-icon">
+                    <span>HandOff</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="footer-legal">
+                    &copy; 2026 HandOff. A KSCore Labs Project. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
