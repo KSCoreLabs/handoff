@@ -150,7 +150,7 @@ apkBtns.forEach(btn => {
         
         try {
             // Fetch latest release from KSCoreLabs HandOff repository
-            const response = await fetch('https://api.github.com/repos/KSCoreLabs/HandOff/releases/latest');
+            const response = await fetch('https://api.github.com/repos/KSCoreLabs/handoff-update/releases/latest');
             
             if (!response.ok) {
                 throw new Error('Release not found or API limit reached');
